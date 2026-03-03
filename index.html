@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta CNPJ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>🔍 Consultar CNPJ</h2>
+        <p class="subtitle">API Receita WS</p>
+        <p class="subtitle">Nicollas Gatão</p>
+        
+        <input type="text" id="cnpjInput" placeholder="Digite apenas números" maxlength="14">
+        <button onclick="buscarCNPJ()">Consultar Empresa</button>
+        
+        <div id="erroMsg" class="erro"></div>
+
+        <div id="resultado">
+            <div class="info-group">
+                <div class="label">Razão Social</div>
+                <div id="res_nome" class="value">-</div>
+            </div>
+            <div class="info-group">
+                <div class="label">Situação</div>
+                <div id="res_situacao" class="value">-</div>
+            </div>
+            <div class="info-group">
+                <div class="label">Atividade Principal</div>
+                <div id="res_atividade" class="value">-</div>
+            </div>
+            <div class="info-group">
+                <div class="label">Capital Social</div>
+                <div id="res_capital" class="value">-</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
